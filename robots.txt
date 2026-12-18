@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jrkidsclinic.in/sitemap.xml
