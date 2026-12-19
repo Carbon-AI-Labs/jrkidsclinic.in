@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://jrkidsclinic.in/sitemap.xml
+Sitemap: https://carbon-ai-labs.github.io/jrkidsclinic.in/sitemap.xml

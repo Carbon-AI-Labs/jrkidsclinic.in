@@ -1,7 +1,7 @@
 (() => {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-// WhatsApp goes to this number (63838 25891). Calls: both 94887 37351 and 63838 25891 are on the page.
-const PHONE='916383825891',wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+// WhatsApp goes to this number. Calls use the tel: links in index.html.
+const PHONE='919488737351',wa=t=>`https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
 const link=(a,t)=>{a.href=wa(t);a.target='_blank';a.rel='noopener'};
 $$('[data-wa]').forEach(a=>link(a,a.dataset.wa));
 
@@ -40,17 +40,17 @@ dob.addEventListener('input',plan);plan();
 
 /* ---- parent tips ---- */
 const T=[['new','😴','Back to sleep','Safe sleep','Always lay your baby on their back to sleep, on a firm, flat bed. Keep pillows, soft toys and loose blankets out of the cot.','#BFE9FF'],
- ['new','🌡️','Fever under 3 months is urgent','Newborn alert','A temperature of 100.4°F (38°C) or more in a baby under 3 months needs a doctor the same day, even if the baby seems fine.','#FFB4D2'],
- ['new','🌼','Yellow skin? Tell us','Jaundice','Some yellow colour in the first week is common. If it spreads to the tummy or legs, or the baby is very sleepy or not feeding, call us.','#FFE08A'],
- ['baby','🍼','Milk only for six months','Feeding','Breast milk, or formula if advised, is all a baby needs for the first six months. No water, honey or gripe water. Start soft home food at six months.','#A8E6CF'],
+ ['new','🌡️','Fever under 3 months is urgent','Newborn alert','A temperature of 100.4°F (38°C) or more in a baby under 3 months needs a doctor the same day, even if the baby seems fine.','#E3D4FF'],
+ ['new','🌼','Yellow skin? Tell us','Jaundice','Some yellow colour in the first week is common. If it spreads to the tummy or legs, or the baby is very sleepy or not feeding, call us.','#CDEEFF'],
+ ['baby','🍼','Milk only for six months','Feeding','Breast milk, or formula if advised, is all a baby needs for the first six months. No water, honey or gripe water. Start soft home food at six months.','#CFC2FF'],
  ['baby','💧','Loose motions? Give ORS','Tummy upset','Give ORS in small sips, often, and keep up the feeds. Call us if your child is very drowsy, has a dry mouth, or passes very little urine.','#D9C8FF'],
- ['baby','🦷','Clean the first tooth','Teeth','Brush from the very first tooth with a smear of fluoride toothpaste the size of a grain of rice, twice a day.','#FFD9A0'],
+ ['baby','🦷','Clean the first tooth','Teeth','Brush from the very first tooth with a smear of fluoride toothpaste the size of a grain of rice, twice a day.','#E9E0FF'],
  ['tod','🥄','Dose by weight, not age','Medicines','A child’s dose depends on their weight. Use the cup or syringe that comes with the syrup, never a kitchen spoon.','#BFE9FF'],
- ['tod','🍇','Cut food small','Choking','Cut grapes and cherry tomatoes into quarters. Avoid whole nuts, popcorn and hard sweets for children under five.','#FFB4D2'],
- ['tod','📱','Screens can wait','Screen time','No screens for children under two, except video calls with family. From two to five years, less than an hour a day, watched together.','#FFE08A'],
- ['kid','🥤','Beat the Chennai heat','Summer','Give water often, even when they do not ask. Light cotton clothes, and outdoor play in the cooler morning and evening.','#A8E6CF'],
+ ['tod','🍇','Cut food small','Choking','Cut grapes and cherry tomatoes into quarters. Avoid whole nuts, popcorn and hard sweets for children under five.','#E3D4FF'],
+ ['tod','📱','Screens can wait','Screen time','No screens for children under two, except video calls with family. From two to five years, less than an hour a day, watched together.','#CDEEFF'],
+ ['kid','🥤','Beat the Chennai heat','Summer','Give water often, even when they do not ask. Light cotton clothes, and outdoor play in the cooler morning and evening.','#CFC2FF'],
  ['kid','🦟','Stop the mosquitoes','Dengue','Empty standing water every week: pots, coolers and old tyres. Use nets, and full sleeves at dawn and dusk.','#D9C8FF'],
- ['kid','🧼','Wash for 20 seconds','Hand washing','Soap and water before eating and after the toilet. Singing “Happy Birthday” twice takes about 20 seconds.','#FFD9A0'],
+ ['kid','🧼','Wash for 20 seconds','Hand washing','Soap and water before eating and after the toilet. Singing “Happy Birthday” twice takes about 20 seconds.','#E9E0FF'],
  ['kid','🌙','Sleep helps them grow','Sleep','School children need 9 to 12 hours of sleep. A fixed bedtime and no screens in the last hour make it easier.','#BFE9FF']];
 const AGE={new:'Newborn',baby:'Baby',tod:'Toddler',kid:'Kids'},grid=$('#tipgrid');
 T.forEach(([a,e,h,k,b,c])=>{const li=document.createElement('li');li.dataset.a=a;
